@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warkop Ario - Nikmatnya Kebersamaan</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f3eb;
+    color: #302016;
+}
+
+header {
+    background: #24150f;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e7ad68;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    min-height: 440px;
+    background: linear-gradient(90deg, #24150fe8, #24150f55),
+    url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600')
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d99a53;
+    color: #24150f;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 55px 8%;
+}
+
+.judul {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.judul h2 {
+    font-size: 32px;
+    color: #57341f;
+}
+
+.judul p {
+    color: #806d5c;
+    margin-top: 8px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000012;
+    transition: .3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+}
+
+.menu-info {
+    padding: 18px;
+}
+
+.menu-info h3 {
+    margin-bottom: 8px;
+}
+
+.menu-info p {
+    font-size: 13px;
+    color: #806d5c;
+    margin-bottom: 12px;
+}
+
+.harga {
+    color: #b56b28;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.kategori {
+    margin-bottom: 35px;
+}
+
+.about {
+    background: #302016;
+    color: white;
+    text-align: center;
+}
+
+.about h2 {
+    color: #e7ad68;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #170e0a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+.wa {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    padding: 15px 22px;
+    border-radius: 40px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px #0003;
+    z-index: 20;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">☕ WARKOP ARIO</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>Selamat Datang<br>di Warkop Ario!</h1>
+        <p>Tempat nongkrong nyaman, kopi nikmat, harga bersahabat.</p>
+        <a href="#menu" class="btn">Lihat Menu Kami</a>
+    </div>
+</div>
+
+<section id="menu">
+    <div class="judul">
+        <h2>Menu Favorit Kami</h2>
+        <p>Nikmati berbagai pilihan makanan dan minuman terbaik.</p>
+    </div>
+
+    <div class="kategori">
+        <h2>☕ Menu Kopi</h2>
+        <br>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500">
+                <div class="menu-info">
+                    <h3>Kopi Hitam</h3>
+                    <p>Kopi hitam klasik dengan aroma khas.</p>
+                    <div class="harga">Rp5.000</div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500">
+                <div class="menu-info">
+                    <h3>Kopi Susu</h3>
+                    <p>Perpaduan kopi dan susu yang nikmat.</p>
+                    <div class="harga">Rp8.000</div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500">
+                <div class="menu-info">
+                    <h3>Es Kopi Ario</h3>
+                    <p>Signature kopi susu spesial Warkop Ario.</p>
+                    <div class="harga">Rp12.000</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="kategori">
+        <h2>🥤 Menu Minuman</h2>
+        <br>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500">
+                <div class="menu-info">
+                    <h3>Es Teh Manis</h3>
+                    <p>Segar diminum kapan saja.</p>
+                    <div class="harga">Rp4.000</div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=500">
+                <div class="menu-info">
+                    <h3>Es Jeruk</h3>
+                    <p>Kesegaran jeruk pilihan.</p>
+                    <div class="harga">Rp6.000</div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=500">
+                <div class="menu-info">
+                    <h3>Teh Hangat</h3>
+                    <p>Teh hangat untuk menemani santai.</p>
+                    <div class="harga">Rp4.000</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="kategori">
+        <h2>🍜 Menu Makanan</h2>
+        <br>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500">
+                <div class="menu-info">
+                    <h3>Indomie Goreng</h3>
+                    <p>Mie goreng dengan bumbu spesial.</p>
+                    <div class="harga">Rp8.000</div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500">
+                <div class="menu-info">
+                    <h3>Indomie Telur</h3>
+                    <p>Mie favorit dengan tambahan telur.</p>
+                    <div class="harga">Rp12.000</div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=500">
+                <div class="menu-info">
+                    <h3>Roti Bakar</h3>
+                    <p>Roti bakar cokelat dan keju.</p>
+                    <div class="harga">Rp10.000</div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500">
+                <div class="menu-info">
+                    <h3>Nasi Goreng</h3>
+                    <p>Nasi goreng spesial ala Warkop Ario.</p>
+                    <div class="harga">Rp15.000</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="about" id="tentang">
+    <h2>Tentang Warkop Ario</h2>
+    <p>
+        Warkop Ario adalah tempat terbaik untuk menikmati kopi,
+        makanan lezat, dan kebersamaan bersama teman maupun keluarga.
+        Harga bersahabat, rasa nikmat, suasana hangat!
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Warkop Ario. All Rights Reserved.</p>
+    <p>Terima kasih telah berkunjung ❤️</p>
+</footer>
+
+<a class="wa"
+href="https://wa.me/6281234567890?text=Halo%20Warkop%20Ario,%20saya%20mau%20pesan"
+target="_blank">
+    ☎ Pesan Sekarang
+</a>
+
+</body>
+</html>
